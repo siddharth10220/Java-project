@@ -1,0 +1,3 @@
+[LOG] Registered user: Rohan (id:2)
+[LOG] User logged in: Rohan (id:2)
+[LOG] Added record for userId 2 recordId 1
